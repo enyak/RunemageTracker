@@ -16,9 +16,9 @@ The plugin simply queues up the next rune for you and sends the chant to the mai
 
 I might make a prebuilt version with an external file to store the runes in, or maybe you could help me with it.
 
+Screenshot:
 <img width="2256" height="1504" alt="2026-12-13-15:51:09-screenshot" src="https://github.com/user-attachments/assets/6ab2dfc0-71df-46a1-9989-32e5e2af58da" />
 RunemageTracker in lower right corner of my BatClient setup.<br>
 
-
-Disclaimer:
+### Disclaimer:
 This plugin has not been approved by the wizardry of BatMUD and is therefore subject to be removed at their request.
