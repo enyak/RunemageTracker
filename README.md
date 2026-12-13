@@ -7,9 +7,17 @@ In order to find workable spells from all possible combinations I used Excel the
 
 The plugin simply queues up the next rune for you and sends the chant to the main window when you click it. You need to mark yourself if it worked or not. I don't have any fancy way to display the results yet, so check your results mudside or parse through the json-file in client root.
 
-Before building, you need to edit the source file (.java) and put in your own runes (comments will guide you to the right vars), as they vary between players. You'll also need to install JDK to build.
+Building:
+- Edit the source file (.java) and put in your own runes (comments will guide you to the right vars), as they vary between players.
+- You'll need to install Java JDK to build (v.8+).
+- Have BatClients [bat_interfaces.jar](https://www.bat.org/batclient/lib/bat_interfaces.jar) in your build directory.
+- Run shell script (chmod +x build.sh && sh build.sh) in linux or batch file (build.bat) in Windows.
+- Copy resulting jar-file to BatClient's plugin-folder: /home/$USER/batclient/plugins in Linux or C:\USERS\[USER]\batclient\plugins (I think) in Windows.
 
 I might make a prebuilt version with an external file to store the runes in, or maybe you could help me with it.
 
 <img width="2256" height="1504" alt="2026-12-13-15:51:09-screenshot" src="https://github.com/user-attachments/assets/6ab2dfc0-71df-46a1-9989-32e5e2af58da" />
 RunemageTracker in lower right corner.
+
+Disclaimer:
+This plugin has not been approved by the wizardry of BatMUD and is therefore subject to be removed at their request.
