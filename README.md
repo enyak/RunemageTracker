@@ -10,3 +10,4 @@ The plugin simply queues up the next rune for you and sends the chant to the mai
 Before building, you need to edit the source file (.java) and put in your own runes (comments will guide you to the right vars), as they vary between players. You'll also need to install JDK to build.
 
 I might make a prebuilt version with an external file to store the runes in, or maybe you could help me with it.
+<img width="2256" height="1504" alt="2026-12-13-15:51:09-screenshot" src="https://github.com/user-attachments/assets/6ab2dfc0-71df-46a1-9989-32e5e2af58da" />
