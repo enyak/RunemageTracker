@@ -1,2 +1,12 @@
 # RunemageTracker
-Helper for testing runemage runes in BatMUD
+Helper plugin for testing runemage runes in BatMUD
+
+BatMUD's Runemages cast spells using a combination of four runes. There are a total of 45 runes (to my knowledge) of which three are considered base runes (offensive, defensive and neutral).
+
+In order to find workable spells from all possible combinations I used Excel the first time. Now I need to do it again and to keep the runes in order I created a python program. The ensuing copy-paste marathon was too much for me, so I decided to create a plugin for the BatClient instead. It's been over a decade since I worked with Java, so I had a little help from Claude.ai.
+
+The plugin simply queues up the next rune for you and sends the chant to the main window when you click it. You need to mark yourself if it worked or not. I don't have any fancy way to display the results yet, so check your results mudside or parse through the json-file in client root.
+
+Before building, you need to edit the source file (.java) and put in your own runes (comments will guide you to the right vars), as they vary between players. You'll also need to install JDK to build.
+
+I might make a prebuilt version with an external file to store the runes in, or maybe you could help me with it.
