@@ -1,5 +1,5 @@
 # RunemageTracker for BatMUD
-Helper plugin for testing runemage runes in BatMUD
+Helper plugin for testing runemage runes in [BatMUD](https://www.bat.org/)
 
 BatMUD's Runemages cast spells using a combination of four runes. There are a total of 45 runes (to my knowledge) of which three are considered base runes (offensive, defensive and neutral).
 
